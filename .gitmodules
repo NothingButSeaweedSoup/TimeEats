@@ -1,0 +1,6 @@
+[submodule "TimeEats-Backend"]
+	path = TimeEats-Backend
+	url = git@github.com:NothingButSeaweedSoup/TimeEats-Backend.git
+[submodule "TimeEats-Frontend"]
+	path = TimeEats-Frontend
+	url = git@github.com:NothingButSeaweedSoup/TimeEats-Frontend.git
